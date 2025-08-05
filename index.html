@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="=default">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malla - Ingeniería en Informática</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Botón para abrir menú de personalización -->
+<button id="boton-config" title="Personalizar tema">⚙️</button>
+
+<!-- Menú de personalización -->
+<div id="menu-temas" class="oculto">
+  <h3>Personalizá tu tema visual :3</h3>
+  <div class="temas-disponibles">
+    <button class="boton-tema" data-theme="default">❤️‍🔥</button>
+    <button class="boton-tema" data-theme="rosado">🌸</button>
+    <button class="boton-tema" data-theme="naranja">🍊</button>
+    <button class="boton-tema" data-theme="lila">🪻</button>
+    <button class="boton-tema" data-theme="verde">🌿</button>
+  </div>
+</div>
+
+  <header>
+    <h1>Ingeniería en Informática</h1>
+      <div class="progreso-container">
+    <label for="barra-progreso">Progreso total:</label>
+    <progress id="barra-progreso" value="0" max="100"></progress>
+    <span id="porcentaje-progreso">0%</span>
+  </div>
+  </header>
+
+  <main class="malla-grid">
+
+    <!-- 1º Año -->
+    <section class="año-columna" id="año-1">
+
+      <h2>1º Año</h2>
+
+      <div class="bloque">
+        <h3>Anual</h3>
+        <div class="materias">
+          <div class="materia" data-id="filosofia">Filosofía</div>
+        </div>
+      </div>
+
+      <div class="bloque">
+        <h3>1er Semestre</h3>
+        <div class="materias">
+          <div class="materia" data-id="algebra1">Álgebra Lineal 1</div>
+          <div class="materia" data-id="analisis1">Análisis Matemático 1</div>
+          <div class="materia" data-id="quimica">Química para Ingenieros</div>
+          <div class="materia" data-id="fundamentos">Fundamentos de Informática</div>
+          <div class="materia" data-id="comunicacion">Prueba de Suficiencia en Comunicación Oral y Escrita</div>
+        </div>
+      </div>
+
+      <div class="bloque">
+        <h3>2do Semestre</h3>
+        <div class="materias">
+          <div class="materia" data-id="ingles">Prueba de Suficiencia de Idioma Inglés</div>
+          <div class="materia" data-id="algebra2">Álgebra Lineal 2</div>
+          <div class="materia" data-id="analisis2">Análisis Matemático 2</div>
+          <div class="materia" data-id="intro-info">Introducción a la Informática</div>
+          <div class="materia" data-id="fisica1">Física 1</div>
+        </div>
+      </div>
+      
+      
+    </section>
+    <!-- 2º Año -->
+<section class="año-columna" id="año-2">
+  <h2>2º Año</h2>
+
+  <div class="bloque">
+    <h3>Anual</h3>
+    <div class="materias">
+      <div class="materia" data-id="teologia">Teología</div>
+      <div class="materia" data-id="estructuras">Estructura de Datos y Algoritmos</div>
+      <div class="materia" data-id="arquitectura">Arquitectura de Computadores</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>1er Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="analisis3">Análisis Matemático 3</div>
+      <div class="materia" data-id="lenguajes1">Lenguajes 1</div>
+      <div class="materia" data-id="fisica2">Física 2</div>
+      <div class="materia" data-id="economia">Economía de la Empresa</div>
+      <div class="materia" data-id="proba1">Probabilidad y Estadística 1</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>2do Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="calculo">Cálculo Avanzado</div>
+      <div class="materia" data-id="lenguajes2">Lenguajes 2</div>
+      <div class="materia" data-id="sistemas1">Sistemas 1</div>
+      <div class="materia" data-id="intro-so">Introducción a los Sistemas Operativos</div>
+      <div class="materia" data-id="fisica-aplicada">Física Aplicada</div>
+      <div class="materia" data-id="proba2">Probabilidad y Estadística 2</div>
+      <div class="materia" data-id="economia2">Economía y Finanzas</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3º Año -->
+<section class="año-columna" id="año-3">
+  <h2>3º Año</h2>
+
+  <div class="bloque">
+    <h3>Anual</h3>
+    <div class="materias">
+      <div class="materia" data-id="redes1">Redes 1</div>
+      <div class="materia" data-id="sistemas2">Sistemas 2</div>
+      <div class="materia" data-id="sistemasop">Sistemas Operativos</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>1er Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="doctrina">Doctrina Social de la Iglesia</div>
+      <div class="materia" data-id="analisis-numerico">Análisis Numérico</div>
+      <div class="materia" data-id="lenguajes3">Lenguajes 3</div>
+      <div class="materia" data-id="bdd1">Bases de Datos 1</div>
+      <div class="materia" data-id="proyectos1">Proyectos Informáticos 1</div>
+      <div class="materia" data-id="pps-tecnico">Práctica Profesional Supervisada Técnico</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>2do Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="etica">Ética Profesional</div>
+      <div class="materia" data-id="lenguajes4">Lenguajes 4</div>
+      <div class="materia" data-id="bdd2">Bases de Datos 2</div>
+      <div class="materia" data-id="proyectos2">Proyectos Informáticos 2</div>
+      <div class="materia" data-id="higiene">Higiene y Seguridad</div>
+    </div>
+  </div>
+</section>
+
+<!-- 4º Año -->
+<section class="año-columna" id="año-4">
+  <h2>4º Año</h2>
+
+  <div class="bloque">
+    <h3>Anual</h3>
+    <div class="materias">
+      <div class="materia" data-id="ingenieria-software">Ingeniería de Software</div>
+      <div class="materia" data-id="sistemas3">Sistemas 3</div>
+      <div class="materia" data-id="redes2">Redes 2</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>1er Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="bdd3">Bases de Datos 3</div>
+      <div class="materia" data-id="invo1">Investigación Operativa 1</div>
+      <div class="materia" data-id="dir-proyectos">Dirección de Proyectos</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>2do Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="compiladores">Compiladores</div>
+      <div class="materia" data-id="analisis-datos">Análisis de Datos</div>
+      <div class="materia" data-id="invo2">Investigación Operativa 2</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5º Año -->
+<section class="año-columna" id="año-5">
+  <h2>5º Año</h2>
+
+  <div class="bloque">
+    <h3>Anual</h3>
+    <div class="materias">
+      <div class="materia" data-id="modelos">Modelos y Simulación</div>
+      <div class="materia" data-id="inteligencia">Sistemas Inteligentes</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>1er Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="auditoria">Auditoría de Sistemas</div>
+      <div class="materia" data-id="tecnicas-datos">Técnicas Avanzadas de Análisis de Datos</div>
+      <div class="materia" data-id="rrhh">Recursos Humanos</div>
+      <div class="materia" data-id="legal">Ingeniería Legal</div>
+      <div class="materia" data-id="pps-ingeniero">Práctica Profesional Supervisada Ingeniero</div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>2do Semestre</h3>
+    <div class="materias">
+      <div class="materia" data-id="proyecto">Proyecto de Grado</div>
+      <div class="materia" data-id="seguridad">Seguridad Informática</div>
+      <div class="materia" data-id="estrategia">Estrategia e Informática</div>
+
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

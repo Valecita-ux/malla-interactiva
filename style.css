@@ -1,0 +1,247 @@
+:root {
+  --color-principal: #ac3030;
+  --color-secundario: #efdbbf;
+  --color-fondo: #ffffff;
+  --color-borde: #000000;
+  --color-texto: #121211;
+}
+
+[data-theme="rosado"] {
+  --color-principal: #d6002b;
+  --color-secundario: #f15667;
+  --color-fondo: #f6bdc0;
+  --color-borde: #800020;
+  --color-texto: #400010;
+}
+
+[data-theme="naranja"] {
+  --color-principal: #f86000;
+  --color-secundario: #f7a438;
+  --color-fondo: #ffde94;
+  --color-borde: #cc5500;
+  --color-texto: #4a2600;
+}
+
+[data-theme="lila"] {
+  --color-principal: #541533;
+  --color-secundario: #775e88;
+  --color-fondo: #221932;
+  --color-borde: #060407;
+  --color-texto: #f5eaff;
+}
+
+[data-theme="verde"] {
+  --color-principal: #73d7b8;
+  --color-secundario: #bee960;
+  --color-fondo: #edffc5;
+  --color-borde: #3f9a6b;
+  --color-texto: #14382f;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: var(--color-principal);
+  font-family:'Playwrite HU', cursive;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-family: "Playwrite AU QLD", cursive;
+}
+
+h3 {
+  font-size: 1.1rem;
+  margin: 10px 0;
+  color: var(--color-texto);
+}
+
+.malla-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center; /* ¡Que se centre de verdad! */
+  align-items: stretch;
+  gap: 20px;
+  max-width: 100%;
+}
+
+.año-columna {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: var(--color-secundario);
+  border: 1px solid var(--color-borde);
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  box-sizing: border-box;
+}
+
+.bloque {
+  margin-bottom: 15px;
+  flex: 1; /* 💡 Hace que todos los bloques dentro de la columna ocupen el espacio disponible */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.materias {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.materia {
+  background-color: var(--color-secundario);
+  color: var(--color-texto);
+  border: 2px solid var(--color-borde);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.materia:hover {
+  background-color: var(--color-secundario);
+}
+
+/* Estados */
+.materia.aprobada {
+  background-color: var(--color-principal);
+  color: white;
+  text-decoration: line-through;
+}
+
+.materia.desbloqueada {
+  background-color: var(--color-secundario);
+  color: var(--color-texto);
+}
+
+.materia.habilitada {
+  background-color: var(--color-principal);
+  color: white;
+}
+
+.materia.bloqueada {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .malla-grid {
+    flex-direction: column;
+  }
+
+  .año-columna {
+    width: 100%;
+  }
+
+  .materias {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .materia {
+    flex: 1 0 45%;
+  }
+}
+
+.progreso-container {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#barra-progreso {
+  width: 80%;
+  height: 25px;
+  margin: 10px 0;
+}
+
+#porcentaje-progreso {
+  display: block;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: var(--color-principal);
+}
+
+
+/* Botón flotante para abrir configuración */
+#boton-config {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--color-principal);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 1000;
+  transition: transform 0.2s ease;
+}
+
+#boton-config:hover {
+  transform: rotate(90deg);
+}
+
+/* Menú de selección de tema */
+#menu-temas {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background-color: var(--color-secundario);
+  border: 2px solid var(--color-borde);
+  border-radius: 15px;
+  padding: 15px;
+  z-index: 999;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  max-width: 200px;
+  text-align: center;
+}
+
+#menu-temas.oculto {
+  display: none;
+}
+
+.temas-disponibles {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.boton-tema {
+  font-size: 1.5rem;
+  padding: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
