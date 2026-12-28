@@ -5,7 +5,7 @@ const correlativas = {
   "teologia": ["filosofia"],
   "estructuras": ["intro-info"],
   "arquitectura": ["intro-info"],
-  // ...y así con todas
+  
 };
 
 
